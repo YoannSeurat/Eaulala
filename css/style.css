@@ -1,5 +1,10 @@
 @font-face {
   font-family: Chillax;
+  src: url(../assets/Chillax/Chillax-Extralight.ttf);
+  font-weight: 200;
+}
+@font-face {
+  font-family: Chillax;
   src: url(../assets/Chillax/Chillax-Light.ttf);
   font-weight: 300;
 }
@@ -7,6 +12,11 @@
   font-family: Chillax;
   src: url(../assets/Chillax/Chillax-Regular.ttf);
   font-weight: 400;
+}
+@font-face {
+  font-family: Chillax;
+  src: url(../assets/Chillax/Chillax-Semibold.ttf);
+  font-weight: 600;
 }
 @font-face {
   font-family: Chillax;
@@ -31,13 +41,15 @@ header section {
     align-items: right;
 }
 
+header nav {
+
+}
+
 #siteName {
     
 }
 
-#menu {
 
-}
 
 #search {
     background-color: #caf0f8;
@@ -53,4 +65,3 @@ header section {
     border-radius:50%;
     width:65px;
     height:65px;
-}

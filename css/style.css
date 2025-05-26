@@ -123,6 +123,10 @@ header {
   height: 24px;
 }
 
+#search:hover {
+  background-color: var(--LIGHTBLUE);
+}
+
 #cart {
   background-color: var(--LIGHTERBLUE);
   border-radius: 50%;
@@ -136,6 +140,10 @@ header {
 #cart img {
   width: 24px;
   height: 24px;
+}
+
+#cart:hover {
+  background-color: var(--LIGHTBLUE);
 }
 
 

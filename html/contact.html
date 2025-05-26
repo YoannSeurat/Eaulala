@@ -8,6 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contact.css">
     <script src="../js/script.js"></script>
 </head>
 <body>
@@ -34,38 +35,74 @@
         </section>
     </header>
 
-    <h2>Contacter le support</h2>
-    <p>Pour toute question ou demande d'assistance, veuillez nous contacter via le formulaire ci-dessous.</p>
-    <form>
-        <label class="required">Votre prenom</label>
-        <input type="text" name="firstName" placeholder="Prenom" required><br
+    <main>
+        <h2>Contacter le support</h2>
+        <p>Pour toute question ou demande d'assistance, veuillez remplir le formulaire ci-dessous.</p>
 
-        <label class="required">Votre nom</label>
-        <input type="text" name="lastName" placeholder="Nom" required><br>
+        <form id="contact-form">
+            <fieldset>
+                <legend>Raison du contact</legend>
+                <select name="reason" class="form-field" required>
+                    <option value="" disabled selected>Choisissez une raison</option>
+                    <option value="question">Question</option>
+                    <option value="order">Suivi de commande</option>
+                    <option value="return">Retour produit</option>
+                    <option value="technical">Problème technique</option>
+                    <option value="feedback">Retour d'expérience</option>
+                    <option value="inquiry">Demande d'information</option>
+                    <option value="partnership">Partenariat</option>
+                    <option value="billing">Facturation</option>
+                    <option value="complaint">Réclamation</option>
+                    <option value="suggestion">Autre</option>
+                </select>
+            </fieldset>
 
-        <label class="required">Votre email</label>
-        <input type="text" name="email" placeholder="Email" required><br>
+            <fieldset>
+                <legend>Votre genre</legend>
+                <label><input type="radio" name="gender" value="mr" required /> Mr.</label>
+                <label><input type="radio" name="gender" value="mme" required /> Mme.</label>
+                <label><input type="radio" name="gender" value="mx" required /> Mx.</label>
+            </fieldset>
 
-        <label class="required">Votre adresse</label>
-        <input type="text" name="adresse" placeholder="Adresse" required><br>
+            <fieldset>
+                <legend>Informations personnelles</legend>
+                <label for="firstname">Prénom</label>
+                <input type="text" id="firstname" name="firstname" class="form-field" required>
 
-        <label class="required">Votre code postal</label>
-        <input type="text" name="postalCode" placeholder="Code postal" required><br>
+                <label for="lastname">Nom</label>
+                <input type="text" id="lastname" name="lastname" class="form-field" required>
 
-        <label class="required">Votre ville</label>
-        <input type="text" name="city" placeholder="Ville" required><br>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" class="form-field" required>
 
-        <label class="required">Téléphone mobile</label>
-        <div class="phone-field">
-            <select>
-                <option value="+33">🇫🇷 +33</option>
-                <option value="+32">🇧🇪 +32</option>
-                <option value="+41">🇨🇭 +41</option>
-            </select>
-            <input type="tel" name="telephone" placeholder="Téléphone mobile" required>
-        </div><br>
-        <button type="submit">Envoyer</button>
-    </form>
+                <label for="address">Adresse</label>
+                <input type="text" id="address" name="address" class="form-field" required>
+
+                <label for="postal">Code postal</label>
+                <input type="text" id="postal" name="postal" class="form-field" required>
+
+                <label for="city">Ville</label>
+                <input type="text" id="city" name="city" class="form-field" required>
+
+                <label for="phone">Téléphone</label>
+                <div class="phone-field">
+                    <select name="country-code" class="form-field">
+                        <option value="+33">🇫🇷 +33</option>
+                        <option value="+32">🇧🇪 +32</option>
+                        <option value="+41">🇨🇭 +41</option>
+                    </select>
+                    <input type="tel" id="phone" name="phone" placeholder="Téléphone mobile" class="form-field" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Votre message</legend>
+                <textarea name="message" placeholder="Votre message ici..." class="form-field" rows="5" required></textarea>
+            </fieldset>
+
+            <button type="submit" class="form-field">Envoyer</button>
+        </form>
+    </main>
 
     <footer>
         <br><br>

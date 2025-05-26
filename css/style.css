@@ -9,7 +9,8 @@
   --DARKGREY : #495057;
   --GREY : #ADB5BD;
   --LIGHTGREY : #E9ECEF;
-  --WHITE : #fffffa;
+  --LIGHTERWHITE : #FFFFFF;
+  --WHITE : #EBF2FA;
 }
 
 
@@ -48,6 +49,7 @@ body {
 }
 
 header {
+  background-color: var(--LIGHTERWHITE);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -148,6 +150,7 @@ header {
 
 
 footer {
+  background-color: var(--LIGHTERWHITE);
   text-align: center;
   font-size: 12px;
 }

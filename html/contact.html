@@ -34,6 +34,39 @@
         </section>
     </header>
 
+    <h2>Contacter le support</h2>
+    <p>Pour toute question ou demande d'assistance, veuillez nous contacter via le formulaire ci-dessous.</p>
+    <form>
+        <label class="required">Votre prenom</label>
+        <input type="text" name="firstName" placeholder="Prenom" required><br
+
+        <label class="required">Votre nom</label>
+        <input type="text" name="lastName" placeholder="Nom" required><br>
+
+        <label class="required">Votre email</label>
+        <input type="text" name="email" placeholder="Email" required><br>
+
+        <label class="required">Votre adresse</label>
+        <input type="text" name="adresse" placeholder="Adresse" required><br>
+
+        <label class="required">Votre code postal</label>
+        <input type="text" name="postalCode" placeholder="Code postal" required><br>
+
+        <label class="required">Votre ville</label>
+        <input type="text" name="city" placeholder="Ville" required><br>
+
+        <label class="required">Téléphone mobile</label>
+        <div class="phone-field">
+            <select>
+                <option value="+33">🇫🇷 +33</option>
+                <option value="+32">🇧🇪 +32</option>
+                <option value="+41">🇨🇭 +41</option>
+            </select>
+            <input type="tel" name="telephone" placeholder="Téléphone mobile" required>
+        </div><br>
+        <button type="submit">Envoyer</button>
+    </form>
+
     <footer>
         <br><br>
         <p>&copy; Copyright 2025 Eaulala. 83 rue Lucien Faure, 33000 Bordeaux. Tous droits réservés.</p>

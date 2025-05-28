@@ -9,8 +9,8 @@
   --DARKGREY : #495057;
   --GREY : #ADB5BD;
   --LIGHTGREY : #E9ECEF;
-  --LIGHTERWHITE : #FFFFFF;
   --WHITE : #EBF2FA;
+  --WHITER : #FFFFFF;
 }
 
 
@@ -46,15 +46,23 @@
 
 body {
   background-color: var(--WHITE);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
 }
 
 header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   background-color: var(--LIGHTERWHITE);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 40px;
+  padding: 10px 40px;
   height: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
 }
 
 .header-left {
@@ -108,7 +116,7 @@ header {
   align-items: center;
   gap: 10px;
   width: 345px;
-  height: 55px;
+  height: 30px;
 }
 
 #search input {
@@ -132,8 +140,8 @@ header {
 #cart {
   background-color: var(--LIGHTERBLUE);
   border-radius: 50%;
-  width: 65px;
-  height: 65px;
+  width: 50px;
+  height: 50px;
   display: flex;
   align-items: center;
   justify-content: center;

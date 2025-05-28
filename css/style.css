@@ -46,6 +46,10 @@
 
 body {
   background-color: var(--WHITE);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
 }
 
 header {
@@ -58,7 +62,6 @@ header {
   align-items: center;
   padding: 10px 40px;
   height: auto;
-  background: var(--WHITE);
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
 }
 

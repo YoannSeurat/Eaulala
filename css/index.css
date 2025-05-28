@@ -293,7 +293,6 @@ cite {
   margin-bottom: 3rem;
   padding-left: 30px;
   background: var(--WHITER);
-  padding: 2rem;
   border-radius: 8px;
   box-shadow: var(--shadow);
   transition: var(--transition);
@@ -449,20 +448,4 @@ cite {
 .team-section,
 .history-cta {
   animation: fadeIn 0.8s ease-out forwards;
-}
-
-.philosophy-banner {
-  animation-delay: 0.2s;
-}
-
-.milestones-timeline {
-  animation-delay: 0.4s;
-}
-
-.team-section {
-  animation-delay: 0.6s;
-}
-
-.history-cta {
-  animation-delay: 0.8s;
 }

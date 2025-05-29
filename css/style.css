@@ -45,7 +45,7 @@
 }
 
 body {
-  background-color: var(--WHITE);
+  background-color: var(--LIGHTGREY);
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -56,13 +56,13 @@ header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: var(--LIGHTERWHITE);
+  background-color: var(--WHITE);
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 10px 40px;
   height: auto;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
 }
 
 .header-left {
@@ -161,6 +161,7 @@ footer {
   background-color: var(--LIGHTERWHITE);
   text-align: center;
   font-size: 12px;
+  margin-bottom: 20px;
 }
 footer a {
   color: var(--DARKBLUE);

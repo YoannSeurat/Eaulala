@@ -60,7 +60,7 @@
 .pop-link {
   display: flex;
   padding: 1.2rem 3rem;
-  background: var(--WHITER);
+  background: var(--WHITE);
   color: var(--BLACK);
   text-decoration: none;
   border-radius: 50px;
@@ -74,7 +74,7 @@
 .pop-link:hover {
   background: transparent;
   border-color: var(--BLACK);
-  transform: translateX(5px);
+  transform: translateX(15px);
 }
 
 .pop-text {
@@ -402,7 +402,6 @@ cite {
   opacity: 0.9;
 }
 
-/* ===== RESPONSIVE DESIGN ===== */
 @media (max-width: 768px) {
   .container {
     padding: 3rem 0;

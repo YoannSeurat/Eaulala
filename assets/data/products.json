@@ -1,212 +1,212 @@
 [
   {
     "brand": "Abatilles",
-    "volume": 33,
-    "img": "../assets/img/products/Abatilles_33.jpg",
-    "price": 0
-  },
-  {
-    "brand": "Abatilles",
-    "volume": 50,
-    "img": "../assets/img/products/Abatilles_50.jpg",
-    "price": 0
-  },
-  {
-    "brand": "Abatilles",
-    "volume": 75,
-    "img": "../assets/img/products/Abatilles_75.jpg",
-    "price": 0
+    "volumes": [
+      33,
+      50,
+      75
+    ],
+    "prices": [
+      2.97,
+      4.5,
+      6.75
+    ]
   },
   {
     "brand": "Acqua Panna",
-    "volume": 25,
-    "img": "../assets/img/products/Acqua Panna_25.jpg",
-    "price": 0
-  },
-  {
-    "brand": "Acqua Panna",
-    "volume": 75,
-    "img": "../assets/img/products/Acqua Panna_75.jpg",
-    "price": 0
+    "volumes": [
+      25,
+      75
+    ],
+    "prices": [
+      2.75,
+      8.25
+    ]
   },
   {
     "brand": "Agua de Benassal",
-    "volume": 100,
-    "img": "../assets/img/products/Agua de Benassal_100.png",
-    "price": 0
+    "volumes": [
+      100
+    ],
+    "prices": [
+      16
+    ]
   },
   {
     "brand": "Badoit",
-    "volume": 75,
-    "img": "../assets/img/products/Badoit_75.png",
-    "price": 0
+    "volumes": [
+      75
+    ],
+    "prices": [
+      4.5
+    ]
   },
   {
     "brand": "Chateldon",
-    "volume": 75,
-    "img": "../assets/img/products/Chateldon_75.jpg",
-    "price": 0
+    "volumes": [
+      75
+    ],
+    "prices": [
+      6.75
+    ]
   },
   {
     "brand": "Eau de Sail",
-    "volume": 80,
-    "img": "../assets/img/products/Eau de Sail_80.png",
-    "price": 0
+    "volumes": [
+      80
+    ],
+    "prices": [
+      8.8
+    ]
   },
   {
     "brand": "Evian",
-    "volume": 33,
-    "img": "../assets/img/products/Evian_33.png",
-    "price": 0
-  },
-  {
-    "brand": "Evian",
-    "volume": 50,
-    "img": "../assets/img/products/Evian_50.png",
-    "price": 0
-  },
-  {
-    "brand": "Evian",
-    "volume": 75,
-    "img": "../assets/img/products/Evian_75.png",
-    "price": 0
+    "volumes": [
+      33,
+      50,
+      75
+    ],
+    "prices": [
+      1.65,
+      2.5,
+      3.75
+    ]
   },
   {
     "brand": "Fiji",
-    "volume": 100,
-    "img": "../assets/img/products/Fiji_100.jpg",
-    "price": 0
-  },
-  {
-    "brand": "Fiji",
-    "volume": 33,
-    "img": "../assets/img/products/Fiji_33.jpg",
-    "price": 0
-  },
-  {
-    "brand": "Fiji",
-    "volume": 50,
-    "img": "../assets/img/products/Fiji_50.jpg",
-    "price": 0
+    "volumes": [
+      33,
+      50,
+      100
+    ],
+    "prices": [
+      1.32,
+      2,
+      4
+    ]
   },
   {
     "brand": "Healsi",
-    "volume": 100,
-    "img": "../assets/img/products/Healsi_100.png",
-    "price": 0
-  },
-  {
-    "brand": "Healsi",
-    "volume": 50,
-    "img": "../assets/img/products/Healsi_50.png",
-    "price": 0
-  },
-  {
-    "brand": "Healsi",
-    "volume": 85,
-    "img": "../assets/img/products/Healsi_85.png",
-    "price": 0
+    "volumes": [
+      50,
+      85,
+      100
+    ],
+    "prices": [
+      3,
+      5.1,
+      6
+    ]
   },
   {
     "brand": "Ice Landing",
-    "volume": 75,
-    "img": "../assets/img/products/Ice Landing_75.jpg",
-    "price": 0
+    "volumes": [
+      75
+    ],
+    "prices": [
+      8.25
+    ]
   },
   {
     "brand": "Jaure",
-    "volume": 100,
-    "img": "../assets/img/products/Jaure_100.png",
-    "price": 0
+    "volumes": [
+      100
+    ],
+    "prices": [
+      5
+    ]
   },
   {
     "brand": "Mehrner Quelle",
-    "volume": 100,
-    "img": "../assets/img/products/Mehrner Quelle_100.jpg",
-    "price": 0
+    "volumes": [
+      100
+    ],
+    "prices": [
+      14
+    ]
   },
   {
     "brand": "Montarcher La Source",
-    "volume": 100,
-    "img": "../assets/img/products/Montarcher La Source_100.png",
-    "price": 0
-  },
-  {
-    "brand": "Montarcher La Source",
-    "volume": 33,
-    "img": "../assets/img/products/Montarcher La Source_33.png",
-    "price": 0
+    "volumes": [
+      33,
+      100
+    ],
+    "prices": [
+      6.6,
+      20
+    ]
   },
   {
     "brand": "Orezza",
-    "volume": 50,
-    "img": "../assets/img/products/Orezza_50.jpg",
-    "price": 0
+    "volumes": [
+      50
+    ],
+    "prices": [
+      3
+    ]
   },
   {
     "brand": "Pedras Salgadas",
-    "volume": 25,
-    "img": "../assets/img/products/Pedras Salgadas_25.png",
-    "price": 0
-  },
-  {
-    "brand": "Pedras Salgadas",
-    "volume": 75,
-    "img": "../assets/img/products/Pedras Salgadas_75.png",
-    "price": 0
-  },
-  {
-    "brand": "Perrier",
-    "volume": 33,
-    "img": "../assets/img/products/Perrier_33.png",
-    "price": 0
+    "volumes": [
+      25,
+      75
+    ],
+    "prices": [
+      3.75,
+      11.25
+    ]
   },
   {
     "brand": "Perrier",
-    "volume": 75,
-    "img": "../assets/img/products/Perrier_75.png",
-    "price": 0
+    "volumes": [
+      33,
+      75
+    ],
+    "prices": [
+      2.31,
+      5.25
+    ]
   },
   {
     "brand": "San Pellegrino",
-    "volume": 25,
-    "img": "../assets/img/products/San Pellegrino_25.png",
-    "price": 0
-  },
-  {
-    "brand": "San Pellegrino",
-    "volume": 75,
-    "img": "../assets/img/products/San Pellegrino_75.png",
-    "price": 0
+    "volumes": [
+      25,
+      75
+    ],
+    "prices": [
+      3.5,
+      10.5
+    ]
   },
   {
     "brand": "Solan de Cabras",
-    "volume": 75,
-    "img": "../assets/img/products/Solan de Cabras_75.png",
-    "price": 0
+    "volumes": [
+      75
+    ],
+    "prices": [
+      11.25
+    ]
   },
   {
     "brand": "VCH Barcelona",
-    "volume": 50,
-    "img": "../assets/img/products/VCH Barcelona_50.png",
-    "price": 0
-  },
-  {
-    "brand": "VCH Barcelona",
-    "volume": 80,
-    "img": "../assets/img/products/VCH Barcelona_80.png",
-    "price": 0
-  },
-  {
-    "brand": "Voss",
-    "volume": 50,
-    "img": "../assets/img/products/Voss_50.png",
-    "price": 0
+    "volumes": [
+      50,
+      80
+    ],
+    "prices": [
+      6.5,
+      10.4
+    ]
   },
   {
     "brand": "Voss",
-    "volume": 80,
-    "img": "../assets/img/products/Voss_80.png",
-    "price": 0
+    "volumes": [
+      50,
+      80
+    ],
+    "prices": [
+      2,
+      3.2
+    ]
   }
 ]

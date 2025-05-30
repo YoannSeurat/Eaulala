@@ -153,6 +153,7 @@ header {
 }
 
 #cart:hover {
+  cursor: pointer;
   background-color: var(--LIGHTBLUE);
 }
 

@@ -1,53 +1,50 @@
 #product-focus-container {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
     justify-content: start;
     background: var(--WHITER, #fff);
     border-radius: 30px;
-    box-shadow: 0 0px 16px rgba(0,0,0,0.1);
-    padding: 40px 30px;
+    box-shadow: 0 0px 16px rgba(0, 0, 0, 0.1);
+    padding: 20px;
     margin: 40px auto;
     max-width: 700px;
+    position: relative;
 }
-
 
 .back-button {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: var(--BLUE);
-    color: var(--WHITER);
+    background: var(--WHITE);
+    color: var(--BLACK);
     text-decoration: none;
     font-size: 1rem;
     font-weight: 500;
     padding: 10px 22px;
+    border: 2px solid var(--WHITE);
     border-radius: 16px;
-    box-shadow: 0 1px 6px rgba(30,144,255,0.08);
-    transition: background 0.3s, transform 0.2s;
+    transition: 0.3s, transform 0.2s;
     margin-bottom: 28px;
+    margin-left: 0;
+    align-self: flex-start;
 }
-
 .back-button img {
     width: 20px;
     height: 20px;
     transform: rotate(180deg);
 }
-
 .back-button:hover {
-    background: var(--DARKBLUE);
-    transform: translateX(-3px) scale(1.03);
+    background: var(--LIGHTGREY);
 }
 
-
-.product-focus {
+#product-focus {
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 0;
-    margin: 0;
+    margin: 0 auto;
 }
-
 
 .product-focus-img {
     height: 350px;
@@ -76,14 +73,39 @@
     margin: 0 0 10px 0;
 }
 
-.product-info .price {
+#volume-btn-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    margin-top: 4px;
+}
+.volume-btn {
+    padding: 8px 18px;
+    font-size: 1rem;
+    border: 1.5px solid var(--GREY);
+    border-radius: 10px;
+    background: var(--WHITER);
+    color: var(--GREY);
+    cursor: pointer;
+    transition: 0.1s;
+}
+.volume-btn.active,
+.volume-btn:hover {
+    border-color: var(--GREY);
+    background: var(--GREY);
+    color: var(--WHITER);
+}
+.volume-btn:hover {
+    background: var(--DARKGREY);
+}
+
+#focus-price {
     font-size: 1.5rem;
     font-weight: bold;
     color: var(--BLUE);
     margin-bottom: 0;
 }
-
-.pricePerLitre {
+#focus-price-per-litre {
     font-size: 1.2rem;
     color: var(--GREY);
     margin-bottom: 20px;
@@ -97,10 +119,9 @@
     border: none;
     border-radius: 18px;
     cursor: pointer;
-    transition: .3s;
-    box-shadow: 0 1px 6px rgba(30,144,255,0.08);
+    transition: 0.3s;
+    box-shadow: 0 1px 6px rgba(30, 144, 255, 0.08);
 }
-
 #add-to-cart:hover {
     background: var(--DARKBLUE);
 }

@@ -90,3 +90,11 @@ button[type="submit"]:hover {
     margin: 20px auto;
     max-width: 800px;
 }
+#a-propos a {
+    font-size: 16px;
+    color: var(--DARKBLUE);
+    text-decoration: none;
+}
+#a-propos a:hover {
+    text-decoration: underline;
+}

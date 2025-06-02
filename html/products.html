@@ -3,59 +3,73 @@
 
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nos produits</title>
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/products.css">
-</head>
-<body>
-    <header>
-        <div class="header-left">
-            <img src="../assets/img/Eaulala-logo.png" alt="Eaulala-logo" class="logo" />
-            <h1 id="siteName">Eaulala</h1>
-        </div>
-
-        <nav class="header-nav" aria-label="Haut de page">
-            <a href="index.html">Accueil</a>
-            <a href="products.html" class="active">Nos produits</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-
-        <section class="header-right">
-            <div id="search">
-                <input id="search-input" type="text" placeholder="Rechercher un produit..." />
-                <img src="../assets/img/search.png" alt="search-logo" />
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Nos produits</title>
+        <link rel="stylesheet" href="../css/style.css" />
+        <link rel="stylesheet" href="../css/products.css" />
+    </head>
+    <body>
+        <header>
+            <div class="header-left">
+                <a href="index.html">
+                    <img
+                        src="../assets/img/Eaulala-logo.png"
+                        alt="Eaulala-logo"
+                        class="logo"
+                    />
+                    <h1 id="siteName">Eaulala</h1>
+                </a>
             </div>
-            <div id="cart">
-                <span id="cart-count"></span>
-                <img src="../assets/img/cart.png" alt="cart-logo" />
-            </div>
-            <div id="cart-dropdown">
-                <div id="cart-dropdown-content"></div>
-            </div>
-        </section>
-    </header>
 
-    <main>
-        <h1>Nos produits</h1>
-        <p>Découvrez notre sélection de produits de qualité.</p>
-        
-        <div id="item-container"></div>
-    </main>
+            <nav class="header-nav" aria-label="Haut de page">
+                <a href="index.html">Accueil</a>
+                <a href="products.html" class="active">Nos produits</a>
+                <a href="contact.html">Contact</a>
+            </nav>
 
-    <footer>
-        <br><br>
-        <p>&copy; Copyright 2025 Eaulala. 83 rue Lucien Faure, 33000 Bordeaux. Tous droits réservés.</p>
-        <nav aria-label="Pied de page">
-            <a href="index.html">Accueil</a> |
-            <a href="products.html" class="active">Nos produits</a> |
-            <a href="contact.html">Contact</a>
-        </nav>
-    </footer>
+            <section class="header-right">
+                <div id="search">
+                    <input
+                        id="search-input"
+                        type="text"
+                        placeholder="Rechercher un produit..."
+                    />
+                    <img src="../assets/img/search.png" alt="search-logo" />
+                </div>
+                <div id="cart">
+                    <span id="cart-count"></span>
+                    <img src="../assets/img/cart.png" alt="cart-logo" />
+                </div>
+                <div id="cart-dropdown">
+                    <div id="cart-dropdown-content"></div>
+                </div>
+            </section>
+        </header>
 
-    <script src="../js/script.js"></script>
-    <script src="../js/products.js"></script>
-</body>
+        <main>
+            <h1>Nos produits</h1>
+            <p>Découvrez notre sélection de produits de qualité.</p>
+
+            <div id="item-container"></div>
+        </main>
+
+        <footer>
+            <br /><br />
+            <p>
+                &copy; Copyright 2025 Eaulala. 83 rue Lucien Faure, 33000
+                Bordeaux. Tous droits réservés.
+            </p>
+            <p>Crédit images : <a href="https://watershop.fr" target="_blank">Watershop</a>, <a href="https://canva.com" target="_blank">Canva</a>, <a href="https://chatgpt.com" target="_blank">ChatGPT</a></p>
+            <nav aria-label="Pied de page">
+                <a href="index.html">Accueil</a> |
+                <a href="products.html" class="active">Nos produits</a> |
+                <a href="contact.html">Contact</a>
+            </nav>
+        </footer>
+
+        <script src="../js/script.js"></script>
+        <script src="../js/products.js"></script>
+    </body>
 </html>

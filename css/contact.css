@@ -1,4 +1,4 @@
-main h1, main p {
+main {
     text-align: center;
 }
 
@@ -13,6 +13,7 @@ main h1, main p {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    text-align: start;
 }
 
 fieldset {
@@ -78,4 +79,14 @@ button[type="submit"] {
 
 button[type="submit"]:hover {
     background-color: var(--DARKBLUE);
+}
+
+
+
+#a-propos {
+    background-color: var(--LIGHTERWHITE);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 800px;
 }

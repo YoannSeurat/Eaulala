@@ -84,6 +84,15 @@ header {
     margin: 0;
 }
 
+.header-left a {
+    text-decoration: none;
+    display: inherit;
+    align-items: inherit;
+    gap: inherit;
+}
+
+
+
 .header-nav {
     display: flex;
     gap: 40px;
@@ -299,11 +308,112 @@ footer a:hover {
 
 
 
-
-
-
-
-
 strong {
     font-weight: 600;
+}
+
+
+
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 10px;
+        height: auto;
+    }
+    .header-left {
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+    .header-nav {
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 10px;
+    }
+    .header-right {
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+    }
+    #search {
+        width: 100%;
+        min-width: 0;
+        max-width: 100vw;
+        padding: 8px 10px;
+    }
+    #cart {
+        width: 44px;
+        height: 44px;
+    }
+    #cart-dropdown {
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        min-width: 90vw;
+        max-width: 98vw;
+        top: 54px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 6px 2vw;
+    }
+    .header-left {
+        flex-direction: row;
+        justify-content: center;
+        gap: 8px;
+    }
+    .logo {
+        height: 36px;
+        width: 36px;
+    }
+    #siteName {
+        font-size: 1.2rem;
+    }
+    .header-nav {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 8px;
+    }
+    .header-right {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    #search {
+        width: 100%;
+        min-width: 0;
+        max-width: 100vw;
+        padding: 6px 6px;
+        font-size: 0.95rem;
+        height: auto;
+    }
+    #search input {
+        font-size: 0.95rem;
+    }
+    #cart {
+        width: 38px;
+        height: 38px;
+    }
+    #cart-count {
+        top: 2px;
+        right: 12px;
+        font-size: 0.8rem;
+        padding: 1px 5px;
+    }
+    #cart-dropdown {
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        min-width: 98vw;
+        max-width: 100vw;
+        top: 48px;
+        font-size: 1rem;
+    }
 }

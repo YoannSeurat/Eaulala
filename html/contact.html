@@ -3,119 +3,229 @@
 
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/contact.css">
-</head>
-<body>
-    <header>
-        <div class="header-left">
-            <img src="../assets/img/Eaulala-logo.png" alt="Eaulala-logo" class="logo" />
-            <h1 id="siteName">Eaulala</h1>
-        </div>
-
-        <nav class="header-nav" aria-label="Haut de page">
-            <a href="index.html">Accueil</a>
-            <a href="products.html">Nos produits</a>
-            <a href="contact.html" class="active">Contact</a>
-        </nav>
-
-        <section class="header-right">
-            <div id="search">
-                <input id="search-input" type="text" placeholder="Rechercher un produit..." />
-                <img src="../assets/img/search.png" alt="search-logo" />
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact</title>
+        <link rel="stylesheet" href="../css/style.css" />
+        <link rel="stylesheet" href="../css/contact.css" />
+    </head>
+    <body>
+        <header>
+            <div class="header-left">
+                <a href="index.html">
+                    <img
+                        src="../assets/img/Eaulala-logo.png"
+                        alt="Eaulala-logo"
+                        class="logo"
+                    />
+                    <h1 id="siteName">Eaulala</h1>
+                </a>
             </div>
-            <div id="cart">
-                <span id="cart-count"></span>
-                <img src="../assets/img/cart.png" alt="cart-logo" />
-            </div>
-            <div id="cart-dropdown">
-                <div id="cart-dropdown-content"></div>
-            </div>
-        </section>
-    </header>
 
-    <main>
-        <h1>Contacter le support</h1>
-        <p>Pour toute question ou demande d'assistance, veuillez remplir le formulaire ci-dessous.</p>
+            <nav class="header-nav" aria-label="Haut de page">
+                <a href="index.html">Accueil</a>
+                <a href="products.html">Nos produits</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
 
-        <form id="contact-form">
-            <fieldset>
-                <legend>Raison du contact</legend>
-                <select name="reason" class="form-field" required>
-                    <option value="" disabled selected>Choisissez une raison</option>
-                    <option value="question">Question</option>
-                    <option value="order">Suivi de commande</option>
-                    <option value="return">Retour produit</option>
-                    <option value="technical">Problème technique</option>
-                    <option value="feedback">Retour d'expérience</option>
-                    <option value="inquiry">Demande d'information</option>
-                    <option value="partnership">Partenariat</option>
-                    <option value="billing">Facturation</option>
-                    <option value="complaint">Réclamation</option>
-                    <option value="suggestion">Autre</option>
-                </select>
-            </fieldset>
-
-            <fieldset>
-                <legend>Votre genre</legend>
-                <label><input type="radio" name="gender" value="mr" required /> Mr.</label>
-                <label><input type="radio" name="gender" value="mme" required /> Mme.</label>
-                <label><input type="radio" name="gender" value="mx" required /> Mx.</label>
-            </fieldset>
-
-            <fieldset>
-                <legend>Informations personnelles</legend>
-                <label for="firstname">Prénom</label>
-                <input type="text" id="firstname" name="firstname" class="form-field" required>
-
-                <label for="lastname">Nom</label>
-                <input type="text" id="lastname" name="lastname" class="form-field" required>
-
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" class="form-field" required>
-
-                <label for="address">Adresse</label>
-                <input type="text" id="address" name="address" class="form-field" required>
-
-                <label for="postal">Code postal</label>
-                <input type="text" id="postal" name="postal" class="form-field" required>
-
-                <label for="city">Ville</label>
-                <input type="text" id="city" name="city" class="form-field" required>
-
-                <label for="phone">Téléphone</label>
-                <div class="phone-field">
-                    <select name="country-code" class="form-field">
-                        <option value="+33">🇫🇷 +33</option>
-                        <option value="+32">🇧🇪 +32</option>
-                        <option value="+41">🇨🇭 +41</option>
-                    </select>
-                    <input type="tel" id="phone" name="phone" placeholder="Téléphone mobile" class="form-field" required>
+            <section class="header-right">
+                <div id="search">
+                    <input
+                        id="search-input"
+                        type="text"
+                        placeholder="Rechercher un produit..."
+                    />
+                    <img src="../assets/img/search.png" alt="search-logo" />
                 </div>
-            </fieldset>
+                <div id="cart">
+                    <span id="cart-count"></span>
+                    <img src="../assets/img/cart.png" alt="cart-logo" />
+                </div>
+                <div id="cart-dropdown">
+                    <div id="cart-dropdown-content"></div>
+                </div>
+            </section>
+        </header>
 
-            <fieldset>
-                <legend>Votre message</legend>
-                <textarea name="message" placeholder="Votre message ici..." class="form-field" rows="5" required></textarea>
-            </fieldset>
+        <main>
+            <h1>Contacter le support</h1>
+            <p>
+                Pour toute question ou demande d'assistance, veuillez remplir le
+                formulaire ci-dessous.
+            </p>
 
-            <button type="submit" class="form-field"><strong>Envoyer</strong></button>
-        </form>
-    </main>
+            <form id="contact-form">
+                <fieldset>
+                    <legend>Raison du contact</legend>
+                    <select name="reason" class="form-field" required>
+                        <option value="" disabled selected>
+                            Choisissez une raison
+                        </option>
+                        <option value="question">Question</option>
+                        <option value="order">Suivi de commande</option>
+                        <option value="return">Retour produit</option>
+                        <option value="technical">Problème technique</option>
+                        <option value="feedback">Retour d'expérience</option>
+                        <option value="inquiry">Demande d'information</option>
+                        <option value="partnership">Partenariat</option>
+                        <option value="billing">Facturation</option>
+                        <option value="complaint">Réclamation</option>
+                        <option value="suggestion">Autre</option>
+                    </select>
+                </fieldset>
 
-    <footer>
-        <br><br>
-        <p>&copy; Copyright 2025 Eaulala. 83 rue Lucien Faure, 33000 Bordeaux. Tous droits réservés.</p>
-        <nav aria-label="Pied de page">
-            <a href="index.html">Accueil</a> |
-            <a href="products.html">Nos produits</a> |
-            <a href="contact.html" class="active">Contact</a>
-        </nav>
-    </footer>
-    <script src="../js/script.js"></script>
-</body>
+                <fieldset>
+                    <legend>Votre genre</legend>
+                    <label
+                        ><input
+                            type="radio"
+                            name="gender"
+                            value="mr"
+                            required
+                        />
+                        Mr.</label
+                    >
+                    <label
+                        ><input
+                            type="radio"
+                            name="gender"
+                            value="mme"
+                            required
+                        />
+                        Mme.</label
+                    >
+                    <label
+                        ><input
+                            type="radio"
+                            name="gender"
+                            value="mx"
+                            required
+                        />
+                        Mx.</label
+                    >
+                </fieldset>
+
+                <fieldset>
+                    <legend>Informations personnelles</legend>
+                    <label for="firstname">Prénom</label>
+                    <input
+                        type="text"
+                        id="firstname"
+                        name="firstname"
+                        class="form-field"
+                        required
+                    />
+
+                    <label for="lastname">Nom</label>
+                    <input
+                        type="text"
+                        id="lastname"
+                        name="lastname"
+                        class="form-field"
+                        required
+                    />
+
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        class="form-field"
+                        required
+                    />
+
+                    <label for="address">Adresse</label>
+                    <input
+                        type="text"
+                        id="address"
+                        name="address"
+                        class="form-field"
+                        required
+                    />
+
+                    <label for="postal">Code postal</label>
+                    <input
+                        type="text"
+                        id="postal"
+                        name="postal"
+                        class="form-field"
+                        required
+                    />
+
+                    <label for="city">Ville</label>
+                    <input
+                        type="text"
+                        id="city"
+                        name="city"
+                        class="form-field"
+                        required
+                    />
+
+                    <label for="phone">Téléphone</label>
+                    <div class="phone-field">
+                        <select name="country-code" class="form-field">
+                            <option value="+33">🇫🇷 +33</option>
+                            <option value="+32">🇧🇪 +32</option>
+                            <option value="+41">🇨🇭 +41</option>
+                        </select>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Téléphone mobile"
+                            class="form-field"
+                            required
+                        />
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Votre message</legend>
+                    <textarea
+                        name="message"
+                        placeholder="Votre message ici..."
+                        class="form-field"
+                        rows="5"
+                        required
+                    ></textarea>
+                </fieldset>
+
+                <button type="submit" class="form-field">
+                    <strong>Envoyer</strong>
+                </button>
+            </form>
+
+
+            <section id="a-propos">
+                <h2>A propos</h2>
+                <p>
+                    Projet réalisé dans le cadre de notre formation de 2ème année de prépa à l'EFREI pour le cours de programmation web.
+                    <br>
+                    Par <strong>Yoann SEURAT</strong> et <strong>Axel MONSARRAT</strong>.
+                    <br><br>
+                    Ce projet s'est déroulé dans une bonne ambiance de collaboration. 
+                    <br>
+                    Nous avons réparti les tâches entre la conception du design et de la maquette sur Figma, la rédaction du code HTML/CSS et l'intégration des fonctionnalités en JS (produits, panier, recherche). 
+                    <br>
+                    Chacun a pu apporter ses idées et compétences, ce qui nous a permis de progresser efficacement et d'apprendre de nouvelles notions.
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <br><br>
+            <p>
+                &copy; Copyright 2025 Eaulala. 83 rue Lucien Faure, 33000
+                Bordeaux. Tous droits réservés.
+            </p>
+            <p>Crédit images : <a href="https://watershop.fr" target="_blank">Watershop</a>, <a href="https://canva.com" target="_blank">Canva</a>, <a href="https://chatgpt.com" target="_blank">ChatGPT</a></p>
+            <nav aria-label="Pied de page">
+                <a href="index.html">Accueil</a> |
+                <a href="products.html">Nos produits</a> |
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </footer>
+        <script src="../js/script.js"></script>
+    </body>
 </html>

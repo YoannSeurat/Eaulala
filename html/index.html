@@ -25,11 +25,15 @@
 
         <section class="header-right">
             <div id="search">
-                <input type="text" placeholder="Rechercher un produit..." />
-                <img src="../assets/img/search.png" alt="search-logo" />
+                <input id="search-input" type="text" placeholder="Rechercher un produit..."/>
+                <img src="../assets/img/search.png" alt="search-logo"/>
             </div>
             <div id="cart">
+                <span id="cart-count"></span>
                 <img src="../assets/img/cart.png" alt="cart-logo" />
+            </div>
+            <div id="cart-dropdown">
+                <div id="cart-dropdown-content"></div>
             </div>
         </section>
     </header>
@@ -149,7 +153,7 @@
                 <div class="container">
                     <h2>Prêt à boire autrement ?</h2>
                     <a href="products.html" class="cta-button">Découvrir notre sélection</a>
-                    <p class="small-text">87% de nos clients déclarent "redécouvrir l'eau grâce à nous"</p>
+                    <p class="small-text">87% de nos clients déclarent "redécouvrir l'eau" grâce à nous</p>
                 </div>
             </section>
         </section>
@@ -165,5 +169,6 @@
             <a href="contact.html">Contact</a>
         </nav>
     </footer>
+    <script src="../js/script.js"></script>
 </body>
 </html>

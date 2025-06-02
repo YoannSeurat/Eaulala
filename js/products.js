@@ -46,4 +46,19 @@ fetch("../assets/data/products.json")
         container.appendChild(item);
       });
     });
+
+    const searchInput = document.getElementById("search-input");
+    searchInput.addEventListener("input", function () {
+      const query = this.value.trim().toLowerCase();
+      const items = document.querySelectorAll("#item-container .item");
+      items.forEach((item) => {
+        // Combine brand and volume for search
+        const text = item.textContent.toLowerCase();
+        if (text.includes(query)) {
+          item.style.display = "";
+        } else {
+          item.style.display = "none";
+        }
+      });
+    });
   });

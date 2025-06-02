@@ -25,11 +25,15 @@
 
         <section class="header-right">
             <div id="search">
-                <input type="text" placeholder="Rechercher un produit..." />
+                <input id="search-input" type="text" placeholder="Rechercher un produit..." />
                 <img src="../assets/img/search.png" alt="search-logo" />
             </div>
             <div id="cart">
+                <span id="cart-count"></span>
                 <img src="../assets/img/cart.png" alt="cart-logo" />
+            </div>
+            <div id="cart-dropdown">
+                <div id="cart-dropdown-content"></div>
             </div>
         </section>
     </header>
@@ -51,6 +55,7 @@
         </nav>
     </footer>
 
+    <script src="../js/script.js"></script>
     <script src="../js/products.js"></script>
 </body>
 </html>

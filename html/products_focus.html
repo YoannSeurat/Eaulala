@@ -7,7 +7,6 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Nos produits</title>
-        <script src="../js/product_focus.js"></script>
         <link rel="stylesheet" href="../css/style.css" />
         <link rel="stylesheet" href="../css/product_focus.css" />
     </head>
@@ -29,14 +28,18 @@
             </nav>
 
             <section class="header-right">
-                <div id="search">
-                    <input type="text" placeholder="Rechercher un produit..." />
-                    <img src="../assets/img/search.png" alt="search-logo" />
-                </div>
-                <div id="cart">
-                    <img src="../assets/img/cart.png" alt="cart-logo" />
-                </div>
-            </section>
+            <div id="search">
+                <input id="search-input" type="text" placeholder="Rechercher un produit..." />
+                <img src="../assets/img/search.png" alt="search-logo" />
+            </div>
+            <div id="cart">
+                <span id="cart-count"></span>
+                <img src="../assets/img/cart.png" alt="cart-logo" />
+            </div>
+            <div id="cart-dropdown">
+                <div id="cart-dropdown-content"></div>
+            </div>
+        </section>
         </header>
 
         <main id="product-focus-container">
@@ -60,5 +63,8 @@
                 <a href="contact.html">Contact</a>
             </nav>
         </footer>
+        
+    <script src="../js/script.js"></script>
+    <script src="../js/product_focus.js"></script>
     </body>
 </html>

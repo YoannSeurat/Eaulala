@@ -126,6 +126,19 @@
     ]
   },
   {
+    "brand": "Mont dore",
+    "volumes": [
+      50,
+      100,
+      150
+    ],
+    "prices": [
+      4.5,
+      9,
+      13.5
+    ]
+  },
+  {
     "brand": "Montarcher La Source",
     "volumes": [
       33,

@@ -1,6 +1,6 @@
 # Eaulala 💧
 
-Site e-commerce de vente d'eaux premium, réalisé dans le cadre du cours de programmation web de 2ème année de classe préparatoire à l'**EFREI**.
+Site e-commerce de vente d'eaux premium, réalisé dans le cadre du cours de programmation web de P2 à l'**EFREI**.
 
 **Auteurs :** Yoann SEURAT & Axel MONSARRAT
 
@@ -88,7 +88,3 @@ Le site est entièrement statique, aucune installation n'est nécessaire.
 - [Watershop.fr](https://watershop.fr)
 - [Canva](https://canva.com)
 - [ChatGPT](https://chatgpt.com)
-
----
-
-© 2025 Eaulala — 83 rue Lucien Faure, 33000 Bordeaux. Tous droits réservés.
